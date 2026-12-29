@@ -1,0 +1,9 @@
+/.vs/
+/ITScanNative/bin/
+/ITScanNative/obj/
+*.vcxproj.user
+
+# Both architectures of the TWAIN runtime are source dependencies.
+!/ITScanNative/lib/Win32/
+!/ITScanNative/lib/x64/
+!/ITScanNative/lib/*/TWAINDSM.dll

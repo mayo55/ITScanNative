@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{3663745D-0079-4720-BC91-4BA6DFD4CD0B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{0EBB1505-D1BE-4755-8E02-4316A91001BC}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{05DDA959-211D-49ED-8FD1-A4C6BA8633D4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{389ABD2F-16E4-4961-BC53-175E50F50F05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib">
+      <UniqueIdentifier>{941BA714-1E0B-4EB0-9E2E-FFDD73344CDF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib\Win32">
+      <UniqueIdentifier>{9CB2B3DF-E10A-4320-940D-E77E976EDC03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib\x64">
+      <UniqueIdentifier>{198DD349-5B37-46AD-ACD0-2FE5782526BB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="lib\licenses">
+      <UniqueIdentifier>{16B8C14A-1459-41A4-A702-82FD1680CE92}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="App.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Bridge.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClCompile Include="Image.cpp">
+      <Filter>ソース ファイル</Filter>
+    </ClCompile>
+    <ClInclude Include="Scan.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>ヘッダー ファイル</Filter>
+    </ClInclude>
+    <ClInclude Include="include\twain.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ResourceCompile Include="App.rc">
+      <Filter>リソース ファイル</Filter>
+    </ResourceCompile>
+    <CopyFileToFolders Include="..\LICENSE" />
+    <CopyFileToFolders Include="..\README.md" />
+    <CopyFileToFolders Include="lib\Win32\TWAINDSM.dll">
+      <Filter>lib\Win32</Filter>
+    </CopyFileToFolders>
+    <CopyFileToFolders Include="lib\x64\TWAINDSM.dll">
+      <Filter>lib\x64</Filter>
+    </CopyFileToFolders>
+    <CopyFileToFolders Include="lib\licenses\TWAIN-DSM.txt">
+      <Filter>lib\licenses</Filter>
+    </CopyFileToFolders>
+  </ItemGroup>
+</Project>
